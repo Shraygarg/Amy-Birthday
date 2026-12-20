@@ -336,7 +336,7 @@ const CODE='14032026';            // Amy's code: 14 March 2026
 const OWNER_CODE='246810';        // YOUR code (opens the Owner Studio). Change it if you like.
 const WEDDING=new Date(2026,2,14,0,0,0);
 const LS_KEY='amy_bday_studio_v1';
-const PHOTO_SLOTS=10;
+const PHOTO_SLOTS=20;
 
 /* ====================== HELPERS ====================== */
 const $=(s,r=document)=>r.querySelector(s);
@@ -352,7 +352,7 @@ function toast(msg,ms=2600){const t=$('#toast');t.textContent=msg;t.classList.ad
 const DEF={
   herName:'Amy',
   fromName:'Your husband',
-  photos:['Us, being us','My favourite person','Look how happy we are','A day I will never forget','Your smile, my favourite view','Adventures together','Little moments, big love','The day we said I do','Just you and me','Forever starts here'].map(c=>({src:'',cap:c})),
+  photos:["Haldi vibes, still glowing", "Caught you smiling again", "Bas tum, aur yeh muskaan", "Mr. and Mrs., my favourite title", "Festival lights, but you outshine them", "Meri Rani, my forever", "Back to the 80s, same love", "Dressed up, still falling for you", "Another birthday, another reason to smile", "Make a wish, I already got mine", "Just two people and one big love", "Peacocks, poses and you", "Safar suhana, saath tumhara", "Mountains high, love higher", "Waterfall selfie, heart full", "Tum ho toh sab theek hai", "Walking into forever, together", "My favourite place: your hug", "My favourite smile in the world", "Little moments, big love"].map(c=>({src:'',cap:c})),
   timeline:[
     {date:'The beginning',title:'When our paths crossed',text:'I had no idea that day would change my whole life.'},
     {date:'Falling for you',title:'Our first date',text:'Nervous smiles, endless talking, and somewhere in between, I knew.'},
